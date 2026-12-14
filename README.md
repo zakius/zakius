@@ -4,7 +4,7 @@ Here I build tools I use myself and share them with people who have the same itc
 
 **Written by hand**, with AI help only in later development:
 
-- [FeedFathom](https://github.com/SmartRSS/FeedFathom): self-hosted RSS and newsletter reader. I designed and built the backend (API, BullMQ feed worker) and parts of the frontend.
+- [FeedFathom](https://github.com/SmartRSS/FeedFathom): self-hosted RSS and newsletter reader. I designed and built the backend (API, BullMQ feed worker) by hand. AI helped with parts of the frontend, and agents now write it under my specification and review.
 - [Smart RSS](https://github.com/SmartRSS/Smart-RSS): Firefox RSS extension I took over, cleaned up and maintained until 2025. About 2,500 daily users.
 - [Pouch](https://github.com/zakius/pouch): browser extension that saves articles to 7 read-it-later services, written after Pocket shut down.
 
